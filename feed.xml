@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Basepage Publish Test</title><subtitle>If you can read this, publish works.</subtitle>
+  <link href="/basepage-publish-test/feed.xml" rel="self"/>
+  <link href="/basepage-publish-test/"/>
+  <id>/basepage-publish-test/</id>
+  <updated>2026-01-15T00:00:00Z</updated>
+  <entry>
+    <title>Hello, world</title>
+    <link href="/basepage-publish-test/posts/2026-01-15-hello-world/"/>
+    <updated>2026-01-15T00:00:00Z</updated>
+    <id>/basepage-publish-test/posts/2026-01-15-hello-world/</id>
+    <content type="html"><p>This is a starter post. The file lives at <code>src/posts/2026-01-15-hello-world.md</code> —
+plain markdown you own outright. Edit it, delete it, or ask your agent to draft a
+new one.</p>
+<h2>Why a basepage</h2>
+<p>Because the web is better when you own your corner of it. No platform between you
+and your readers, no feed algorithm, no landlord. Your files, your domain, your
+words.</p>
+<h2>What's next</h2>
+<ul>
+<li>Write something real here.</li>
+<li>Run <code>basepage serve</code> and watch this page reload as you edit.</li>
+<li>When it's ready, <code>basepage publish</code> puts it on your domain.</li>
+</ul>
+</content>
+  </entry>
+</feed>
